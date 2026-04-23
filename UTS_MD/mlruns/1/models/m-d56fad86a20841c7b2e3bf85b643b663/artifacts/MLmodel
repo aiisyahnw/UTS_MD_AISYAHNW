@@ -1,0 +1,23 @@
+artifact_path: /Users/azimah/Downloads/UTS_MD/mlruns/1/models/m-d56fad86a20841c7b2e3bf85b643b663/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+    skops_trusted_types: null
+mlflow_version: 3.10.1
+model_id: m-d56fad86a20841c7b2e3bf85b643b663
+model_size_bytes: 522427
+model_uuid: m-d56fad86a20841c7b2e3bf85b643b663
+prompts: null
+run_id: 8ba114f2b4ce4776aad0f8b0f4161c5c
+utc_time_created: '2026-04-23 14:55:06.442358'
